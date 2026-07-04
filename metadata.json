@@ -1,0 +1,8 @@
+{
+  "name": "ÓticaFlow - Gestão Inteligente para Óticas",
+  "description": "Sistema SaaS completo para gestão de óticas com ERP, CRM, IA e integração nativa com WhatsApp.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
